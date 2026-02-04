@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# IntelliJ / IDEs
+.idea/
+*.iml
+
+# Java
+target/
+
+# Node
+frontend/node_modules/
+
+# Logs
+*.log
+
